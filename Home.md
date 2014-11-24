@@ -9,3 +9,4 @@ When I create a client for my hardcoded external IP address (no DNS lookup) I do
 
 I've been hacking at this all morning and can't get past the point where the client can't connect to an external IP with proper port forwarding configured and externally visible.
 
+windoze, router, and modem firewalls all disabled.
