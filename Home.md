@@ -1,1 +1,3 @@
---edited--
+Welcome to the xRAT wiki!
+
+Under construction...
