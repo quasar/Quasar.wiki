@@ -1,3 +1,3 @@
-Welcome to the xRAT wiki!
+Welcome to the Quasar wiki!
 
 Under construction...
