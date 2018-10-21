@@ -1,5 +1,3 @@
-# Protocol Specification
-
 ## Overview
 
 The communication between the Quasar server and clients uses Transport Layer Security (TLS) with client & server certificates. TLS provides privacy and data integrity between the communicating components. TLS application data packets contain the Quasar payload, which consists of a 2 bytes unsigned message length and the compressed & serialized message.
