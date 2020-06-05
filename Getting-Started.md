@@ -1,10 +1,19 @@
 ## 1. Download Quasar
 
-Usually most users want the stable version of Quasar, which can be found on the [releases page](https://github.com/quasar/Quasar/releases). Bleeding edge versions with latest features, improvements and bug-fixes can are located at the [CI server](https://ci.appveyor.com/project/MaxXor/quasar). These builds should be used with caution as they may contain critical bugs.
+First you have to download Quasar. The recommended way to download Quasar is from the GitHub release page, which can be found [here](https://github.com/quasar/Quasar/releases). Bleeding edge versions with latest features, improvements and bug-fixes can are located at the [CI server](https://ci.appveyor.com/project/MaxXor/quasar). These builds should be used with caution as they may contain critical bugs.
+
+## 2. First run
+
+Extract the downloaded files and make sure that at least .NET Framework 4.5.2 is installed. It comes preinstalled with Windows 10 and you will be notified anyways by Windows if you try to run Quasar without having the required .NET Framework version installed. The main application which is used to remotely administrate computers is called `Quasar.exe`. You can create an shortcut to it by right-clicking the file and selecting `Send to -> Desktop (create shortcut)` or pin the application to your taskbar while its running by performing a right click on the icon and selecting `Pin to taskbar`.
+
+After having successfully started `Quasar.exe` a certificate creation window will up and help you to create a server certificate which is required to secure the communication between the server and clients. A certificate can either be created or imported. Importing is only necessary when restoring a previous Quasar installation. The creation process might take a while. Once completed you will be asked to backup the created `quasar.p12` certificate file. It is important to create a backup of this file in a secure location, it is unique and required to restore a previous Quasar installation. Without a valid certificate backup the existing client will not be able to connect to the server.
+
 
 ## 2. Building a Client
 
 After starting `Quasar.exe` for the first time, you will need to build a client for deployment. Use the button `Builder` at the top of the Quasar application to start the client configuration. After configuring the client for your needs, click the `Build` button and choose a location to save the built client.
+
+![firewall_request](https://user-images.githubusercontent.com/7271470/83924014-ca037500-a783-11ea-939b-bb4ce113d97f.png)
 
 ## 3. Connecting the Server and Client
 
