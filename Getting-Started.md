@@ -10,13 +10,13 @@ After having successfully started `Quasar.exe` a certificate creation window wil
 
 ## 3. Start the Server
 
-Now it is time to actually start the Quasar server. To do that click on `Settings` at the top of the Quasar window, enter an unused port number or use the default port, and check to listen for new connections on startup. During the first start of the Quasar server it might be possible for a firewall alert to pop up. Simplified it says that Quasar is trying to allow remote connections to your computer, which is exactly what this program does. Also it is important to understand that the mentioned remote connections are only possible when the Quasar server is running. When stopped, packets received for the Quasar servers are dropped.
+Now it is time to actually start the Quasar server. To do that click on `Settings` at the top of the Quasar window, enter an unused port number or use the default port, and check to listen for new connections on startup. During the first start of the Quasar server it might be possible for a firewall alert to pop up. Simplified it says that Quasar is trying to listen for connection requests from other computers. Also it is important to understand that the mentioned connections are only possible when the Quasar server is running. When stopped, packets received for the Quasar servers are dropped.
 
 ![firewall_request](https://user-images.githubusercontent.com/7271470/83924014-ca037500-a783-11ea-939b-bb4ce113d97f.png)
 
 ## 2. Building a Client
 
-After starting `Quasar.exe` for the first time, you will need to build a client for deployment. Use the button `Builder` at the top of the Quasar application to start the client configuration. After configuring the client for your needs, click the `Build` button and choose a location to save the built client.
+After starting `Quasar.exe` for the first time, you will need to build a client for deployment on your computers. Use the button `Builder` at the top of the Quasar application to start the client configuration. After configuring the client for your needs, click the `Build` button and choose a location to save the built client.
 
 ## 3. Connecting the Server and Client
 
