@@ -1,6 +1,6 @@
 ## 1. Download Quasar
 
-Usually most users want the stable version of Quasar, which can be found on the [releases page](https://github.com/quasar/QuasarRAT/releases). Bleeding edge versions with latest features, improvements and bug-fixes can are located at the [CI server](https://ci.appveyor.com/project/MaxXor/quasarrat). These builds should be used with caution as they may contain critical bugs.
+Usually most users want the stable version of Quasar, which can be found on the [releases page](https://github.com/quasar/Quasar/releases). Bleeding edge versions with latest features, improvements and bug-fixes can are located at the [CI server](https://ci.appveyor.com/project/MaxXor/quasar). These builds should be used with caution as they may contain critical bugs.
 
 ## 2. Building a Client
 
