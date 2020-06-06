@@ -34,4 +34,18 @@ The autostart option allows the client to be automatically started once the user
 
 ## Assembly settings
 
+### Assembly information
+
+Assembly attributes are values that provide information about an assembly. These settings influence the resulting assembly information of the client as shown below.
+
+![file_properties](https://user-images.githubusercontent.com/7271470/83942521-5f3e5200-a7f4-11ea-9972-0909cefa9af4.png)
+
+### Assembly icon
+
+The assembly icon can be changed to adjust the appearance of the client to internal company policies. The icon must be in the ICO file format, at least 16x16 in size and end with the `.ico` extension.
+
 ## Monitoring settings
+
+### Keylogger
+
+Additionally a keylogger can be used to monitor keyboard input. It does monitor all typed keys and has Unicode support for non-Latin-based systems like Cyrillic or Chinese. A directory name to store the log files has to be set, it will be created in the User Application Data directory. Optionally the log directory can be hidden.
