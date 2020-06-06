@@ -14,6 +14,14 @@ The unattended mode allows remote control of the client without user interaction
 
 ## Connection settings
 
+### Connection hosts
+
+The hosts list is used to store all available hosts which the client can connect to. A new host can be added by entering an IP (v4 or v6) address or hostname in combination with a port number. The DNS resolution for hostnames will prefer resolved IPv4 addresses and only use the resolved IPv6 address if no IPv4 address is available.
+
+### Reconnect delay
+
+The reconnect delay defines the time to wait between subsequent connection attempts. The default number is usually sufficient.
+
 ## Installation settings
 
 ## Assembly settings
