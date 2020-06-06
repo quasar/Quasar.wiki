@@ -24,6 +24,14 @@ The reconnect delay defines the time to wait between subsequent connection attem
 
 ## Installation settings
 
+### Installation location
+
+An automatic installation of the client once started can be enabled in the installation settings. There are currently three directories available for installation: `User Application Data`, `Program Files` and `System`. While the first one can be used to install the client without problems, the latter two require administrative privileges. In addition to the installation directory a subdirectory (optional) and filename (required) can be chosen. Optionally both of the file attributes can be set to hidden. To confirm the settings a preview of the resulting installation path is shown in the client builder.
+
+### Autostart
+
+The autostart option allows the client to be automatically started once the user logs in. Additionally a startup name for the client can be chosen.
+
 ## Assembly settings
 
 ## Monitoring settings
