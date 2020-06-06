@@ -1,0 +1,1 @@
+Thank you for using Quasar - https://www.whd.biz
