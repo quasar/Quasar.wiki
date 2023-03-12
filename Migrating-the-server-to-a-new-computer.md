@@ -1,1 +1,1 @@
-todo
+To migrate the Quasar server to a new computer simply copy the whole Quasar server directory to the new computer. Especially the config and the `quasar.p12` file are important. Also make sure to check your firewall settings and port forwarding at your router, so it correctly translates to the new IP.
